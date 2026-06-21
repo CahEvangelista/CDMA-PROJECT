@@ -1,0 +1,10 @@
+Fase 2:
+	Uma estação base;
+	1 emissor cria sinal cdma;
+	injetam o sinal no cdma com um nivel de atenuação intermédio (0.5);
+	Recetor extrai a sequência de bits e compara com a sequência de bits do recetor;
+	gráfico de SNR/BER;
+	
+Fase 3:
+	3 emissores (código de espalhamento de tamanho 32 (fator de espalhamento) frequência amostragem 10 amostras/chips);
+	injetam no canal com a mesma atenuação

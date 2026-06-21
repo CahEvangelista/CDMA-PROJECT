@@ -1,0 +1,12 @@
+
+
+
+
+(fatores de atenuação]0,1], nível de ruido) -> Canal -> Sinal cdma na entrada do recetor
+
+Atenuar vários sinais com um valor input dado pelo canal
+soma-los
+
+somar ruído de Additive White Gaussian Noise
+
+interface de plot de sinais

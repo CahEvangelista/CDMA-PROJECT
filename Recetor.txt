@@ -1,0 +1,8 @@
+Recetor:
+
+Multiplicar o sinal recebido pelo código
+integrar ao longo de cada bit
+comparar o resultado da integração com zero
+
+>=0 -> 1
+<0 -> -1

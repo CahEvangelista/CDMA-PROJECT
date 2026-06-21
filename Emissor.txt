@@ -1,0 +1,51 @@
+Projeto Redes Móveis
+
+Código de espalhamento - código ortogonal
+
+Matriz de Hadamard matriz quadrada de 1 a -1 (códigos de Walsh)
+
+H0 = [1]
+
+H1 = [H0  H0 		[1  1
+      H0 _H0]		 1 -1]
+      
+
+Hn = [Hn-1  Hn-1	
+      Hn-1 _Hn-1]
+    	
+códigos com comprimento = 2^n
+
+Criar um emissor
+
+Ai -> [Emissor] -> sinal cdma
+	código de walsh
+	Spreading factor X
+
+Código fonte:
+
+Array int(cdma) emissor(Array mensagem, Array código_espalhamento,int frequencia_amostragem) -> frequencia_amostragem é o número de amostras por chips
+Array int mensagem gera_bits(int size (10k a 100k))
+Matriz gerador_códigos(spreading factor (ordem da matriz))
+
+Bits:
+Ex:
+1 1 1 -1 -1 1 -1 1 -> 8 bits
+
+4 chips por bit
+
+1 1 1 1 | 1 1 1 1 | 1 1 1 1 | -1 -1 -1- 1 | -1 -1 -1 -1 | 1 1 1 1 | -1- 1 -1 -1 | 1 1 1 1 | 32 chips. 
+
+Cada chip tem um x numero de amostras
+fator de espalhamento 4
+
+128 amostras finais
+
+Ex:
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ -> chips por bit
+
+Fator de espalhamento = 4
+
+Código de espalhamento : 1 -1 1 -1
+
+|----|_ _ _ _|----|_ _ _ _|
+  1   	-1    	1    -1

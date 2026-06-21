@@ -1,0 +1,11 @@
+SinalCDMA1 = emissor()
+Sinal CDMA2 = emissor()
+
+for SNR = SNRmin to SNRmax
+	saida_canal = canal(SinalCDMA1,SinalCDMA2,at,SNR)
+	bitsRecebidos1 =recetor(saida_canal,código1)
+	bitsRecebidos2 =recetor(saida_canal,código1)
+	ber1 = BER(bitsEmitidos,bitsRecebidos1)
+	ber2 = BER(bitsEmitidos,bitsRecebidos2)
+	
+	desynchronizeSignal()
